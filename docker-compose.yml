@@ -39,6 +39,7 @@ services:
 
   api-ecosonar:
     build: ./EcoSonar-API
+    platform: linux/amd64
     container_name: ecosonar_api
     restart: unless-stopped
     networks:
