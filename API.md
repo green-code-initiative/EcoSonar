@@ -83,7 +83,7 @@ Locally, available at this address : `http://localhost:3002/swagger/`
 
 - **Error Response:**
 
-EcoSonar API is not able to request the MongoDB Database or an internal error occured
+EcoSonar API is not able to request the MongoDB Database or an internal error occurred
 
 - **Code:** 500 Internal Server Error <br />
 
